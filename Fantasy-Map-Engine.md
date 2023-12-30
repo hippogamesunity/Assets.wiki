@@ -1,2 +1,2 @@
 ### How to add custom sprites?
-Just put your images to a corresponding folder in `FantasyMapEditor/Images`, set `Import Settings` (the same as other sprites), select `SpriteCollection` and press `Refresh`.
+Just put your images to a corresponding folder in `FantasyMapEditor/Images`, set `Import Settings` (the same as other sprites have), select `SpriteCollection` and press `Refresh`.
