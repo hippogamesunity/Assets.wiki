@@ -10,4 +10,13 @@
 * macOS
 * Windows (Standalone)
 
+### Supported platforms
+| Feature / Platform | Android | iOS| macOS | WebGL | UWP | Windows (Standalone) |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| Decode ALL | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
+| Encode WAV | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
+| Encode MP3 | ⬤ | ⬤ |  |  |  | ⬤ |
+| Encode OGG | ⬤ | ⬤ | ⬤ |  |  | ⬤ |
+| Edit `AudioClip` | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
+
 ### Script reference
