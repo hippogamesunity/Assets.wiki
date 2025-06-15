@@ -25,10 +25,22 @@
 | Method | Arguments | Description |
 | :--- | :--- | :--- |
 | AudioEncoder.Encode| AudioClip clip, AudioFormat format, int bitRate = 128, float quality = 0.4f | Performs audio clip encoding to the selected format. |
-| AudioEncoder.Encode| string path, AudioClip clip, AudioFormat format, int bitRate = 128, float quality = 0.4f | Performs audio clip encoding to the selected format. |
+| AudioEncoder.Encode | string path, AudioClip clip, AudioFormat format, int bitRate = 128, float quality = 0.4f | Performs audio clip encoding to the selected format. |
 | AudioEncoder.EncodeToWav | AudioClip clip | Saves AudioClip as Waveform Audio File (WAV) and returns a byte array. |
 | AudioEncoder.EncodeToWav | AudioClip clip, string path | Saves AudioClip as Waveform Audio File (WAV) to the specified path. |
 | AudioEncoder.EncodeToMp3 | AudioClip clip, int bitRate = 128 | Saves AudioClip as MP3 and returns a byte array. |
 | AudioEncoder.EncodeToMp3 | AudioClip clip, string path, int bitRate = 128 | Saves AudioClip as MP3 to the specified path. |
 | AudioEncoder.EncodeToOgg | AudioClip clip | Saves AudioClip as Ogg Vorbis (OGG) and returns a byte array. |
 | AudioEncoder.EncodeToOgg | AudioClip clip, string path | Saves AudioClip as Ogg Vorbis (OGG) to the specified path. |
+### AudioEditor
+| Method | Arguments | Description |
+| :--- | :--- | :--- |
+| AudioEditor.Copy | AudioClip source | Copies `AudioClip` and returns a new AudioClip instance. |
+| AudioEditor.Cut | AudioClip source, float start, float end | Cuts `AudioClip` by start and end time given (in seconds) and returns a new `AudioClip` instance. |
+| AudioEditor.ToMono | AudioClip source, bool average = true | Forces `AudioClip` (with 2 channels) to mono and returns a new AudioClip instance. Halves stereo `AudioClip` size. |
+| AudioEditor.SetSampleRate | AudioClip source, int frequency | Changes `AudioClip` frequency and returns a new `AudioClip` instance. |
+| AudioEditor.SetSpeed | AudioClip source, float speed | Changes `AudioClip` speed and returns a new `AudioClip` instance. Default playback speed is 1. |
+| AudioEditor.TrimSilence | AudioClip source, float min = 0.005f | Removes silence (empty samples) from the beginning and from the end of `AudioClip` and returns a new `AudioClip` instance. |
+| AudioEditor.ReadMeta | string path | Reads `ID3` tags from audio files. |
+| AudioEditor.CreateHistogramTexture | AudioClip clip, Color32 color, Color32 background, int width = 512, int height = 32 | Creates a histogram for `AudioClip` and returns a `Texture2D` instance. |
+| AudioEditor.CreateHistogramSprite | AudioClip clip, Color32 color, Color32 background, int width = 512, int height = 32 | Creates a sprite for `AudioClip` and returns a `Sprite` instance. |
