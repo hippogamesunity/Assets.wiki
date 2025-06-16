@@ -5,12 +5,12 @@
 * [Unity Asset Store](https://assetstore.unity.com/packages/slug/206886)
 
 ## Supported platforms
-| Feature / Platform | Android | iOS| macOS | WebGL | UWP | Windows (Standalone) |
+| Feature / Platform | Android | iOS| macOS | Windows (Standalone) | UWP | WebGL |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: |
 | Decode ALL | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
-| Encode WAV | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
-| Encode MP3 | ⬤ | ⬤ |  |  |  | ⬤ |
-| Encode OGG | ⬤ | ⬤ | ⬤ |  |  | ⬤ |
+| Encode WAV | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |  |
+| Encode MP3 | ⬤ | ⬤ |  | ⬤ |  |  |
+| Encode OGG | ⬤ | ⬤ | ⬤ | ⬤ |  |  |
 | Edit `AudioClip` | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
 
 ## Script reference
