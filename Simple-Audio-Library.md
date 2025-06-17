@@ -31,12 +31,12 @@ __* WebGL does not support System.IO as there is no file system in a browser. Al
 | :--- | :--- | :--- |
 | AudioEncoder.Encode| AudioClip clip, AudioFormat format, int bitRate = 128, float quality = 0.4f | Performs audio clip encoding to the selected format. |
 | AudioEncoder.Encode | string path, AudioClip clip, AudioFormat format, int bitRate = 128, float quality = 0.4f | Performs audio clip encoding to the selected format. |
-| AudioEncoder.EncodeToWav | AudioClip clip | Saves AudioClip as Waveform Audio File (WAV) and returns a byte array. |
-| AudioEncoder.EncodeToWav | AudioClip clip, string path | Saves AudioClip as Waveform Audio File (WAV) to the specified path. |
-| AudioEncoder.EncodeToMp3 | AudioClip clip, int bitRate = 128 | Saves AudioClip as MP3 and returns a byte array. |
-| AudioEncoder.EncodeToMp3 | AudioClip clip, string path, int bitRate = 128 | Saves AudioClip as MP3 to the specified path. |
-| AudioEncoder.EncodeToOgg | AudioClip clip | Saves AudioClip as Ogg Vorbis (OGG) and returns a byte array. |
-| AudioEncoder.EncodeToOgg | AudioClip clip, string path | Saves AudioClip as Ogg Vorbis (OGG) to the specified path. |
+| AudioEncoder.EncodeToWav | AudioClip clip | Saves `AudioClip` as Waveform Audio File (WAV) and returns a byte array. |
+| AudioEncoder.EncodeToWav | AudioClip clip, string path | Saves `AudioClip` as Waveform Audio File (WAV) to the specified path. |
+| AudioEncoder.EncodeToMp3 | AudioClip clip, int bitRate = 128 | Saves `AudioClip` as MP3 and returns a byte array. |
+| AudioEncoder.EncodeToMp3 | AudioClip clip, string path, int bitRate = 128 | Saves `AudioClip` as MP3 to the specified path. |
+| AudioEncoder.EncodeToOgg | AudioClip clip | Saves `AudioClip` as Ogg Vorbis (OGG) and returns a byte array. |
+| AudioEncoder.EncodeToOgg | AudioClip clip, string path | Saves `AudioClip` as Ogg Vorbis (OGG) to the specified path. |
 ### AudioEditor
 | Method | Arguments | Description |
 | :--- | :--- | :--- |
