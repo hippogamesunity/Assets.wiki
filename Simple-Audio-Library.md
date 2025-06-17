@@ -40,7 +40,7 @@ __* WebGL does not support System.IO as there is no file system in a browser. Al
 ### AudioEditor
 | Method | Arguments | Description |
 | :--- | :--- | :--- |
-| AudioEditor.Copy | `AudioClip` source | Copies `AudioClip` and returns a new AudioClip instance. |
+| AudioEditor.Copy | `AudioClip` source | Copies `AudioClip` and returns a new `AudioClip` instance. |
 | AudioEditor.Cut | `AudioClip` source, `float` start, `float` end | Cuts `AudioClip` by start and end time given (in seconds) and returns a new `AudioClip` instance. |
 | AudioEditor.ToMono | `AudioClip` source, `bool` average = true | Forces `AudioClip` (with 2 channels) to mono and returns a new AudioClip instance. Halves stereo `AudioClip` size. |
 | AudioEditor.SetSampleRate | `AudioClip` source, `int` frequency | Changes `AudioClip` frequency and returns a new `AudioClip` instance. |
