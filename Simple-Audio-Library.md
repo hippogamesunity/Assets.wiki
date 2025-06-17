@@ -29,7 +29,7 @@ __* WebGL does not support System.IO as there is no file system in a browser. Al
 ### AudioEncoder
 | Method | Arguments | Description |
 | :--- | :--- | :--- |
-| AudioEncoder.Encode| AudioClip clip, AudioFormat format, int bitRate = 128, float quality = 0.4f | Performs audio clip encoding to the selected format. |
+| AudioEncoder.Encode| AudioClip clip, AudioFormat format, int bitRate = 128, float quality = 0.4f | Performs `AudioClip` encoding to the selected format. |
 | AudioEncoder.Encode | string path, AudioClip clip, AudioFormat format, int bitRate = 128, float quality = 0.4f | Performs audio clip encoding to the selected format. |
 | AudioEncoder.EncodeToWav | AudioClip clip | Saves `AudioClip` as Waveform Audio File (WAV) and returns a byte array. |
 | AudioEncoder.EncodeToWav | AudioClip clip, string path | Saves `AudioClip` as Waveform Audio File (WAV) to the specified path. |
