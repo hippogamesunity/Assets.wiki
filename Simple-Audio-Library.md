@@ -22,8 +22,8 @@
 | AudioLoader.Load | byte[] binary, AudioFormat format | Synchronously loads an audio clip from bytes and returns `AudioClip` instance. On large files code execution may freeze, consider using `LoadAsync()`. |
 | AudioLoader.LoadAsync | string path, Action<bool, string, AudioClip> callback | Asynchronously loads an audio clip from the specified path and returns `AudioClip` instance in callback. Should be started as a coroutine with `StartCoroutine()`. |
 | AudioLoader.LoadAsync | byte[] binary, AudioFormat format, Action<bool, string, AudioClip> callback | Asynchronously loads audio an clip from bytes and returns `AudioClip` instance in callback. Should be started as a coroutine with `StartCoroutine()`. |
-| AudioEditor.LoadFromWeb | string url | Synchronously loads an audio clip from the specified URL and returns AudioClip instance. On large files code execution may freeze, consider using LoadFromWebAsync(). |
-| AudioEditor.LoadFromWebAsync | string url, Action<bool, string, AudioClip> callback | Asynchronously loads an audio clip from the specified URL and returns AudioClip instance in callback. Should be started as a coroutine with StartCoroutine(). |
+| AudioEditor.LoadFromWeb | string url | Synchronously loads an audio clip from the specified URL and returns `AudioClip` instance. On large files code execution may freeze, consider using LoadFromWebAsync(). |
+| AudioEditor.LoadFromWebAsync | string url, Action<bool, string, AudioClip> callback | Asynchronously loads an audio clip from the specified URL and returns `AudioClip` instance in callback. Should be started as a coroutine with StartCoroutine(). |
 
 __* WebGL does not support System.IO as there is no file system in a browser. All methods that work with `path` are unavailable for WebGL.__
 ### AudioEncoder
