@@ -7,10 +7,11 @@
 ## Supported platforms
 | Feature / Platform | Android | iOS| macOS | Windows (Standalone) | UWP | WebGL |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| Decode ALL | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
-| Encode WAV | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |  |
-| Encode MP3 | ⬤ | ⬤ |  | ⬤ |  |  |
-| Encode OGG | ⬤ | ⬤ | ⬤ | ⬤ |  |  |
+| Load from file/binary| ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |  |
+| Load from web | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
+| Encode to WAV | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
+| Encode to MP3 | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
+| Encode to OGG | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
 | Edit `AudioClip` | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
 
 ## Script reference
@@ -50,7 +51,6 @@ __* WebGL does not support System.IO as there is no file system in a browser. Al
 | AudioEditor.CreateHistogramSprite | AudioClip clip, Color32 color, Color32 background, int width = 512, int height = 32 | Creates a sprite for `AudioClip` and returns a `Sprite` instance. |
 
 ## Known issues
-* MP3 encoding does not work for macOS
 * When MP3 encoding results in a zero-byte file for small audio files, it's usually due to the MP3's lossy compression and the specific encoding parameters used.
-* WebGL does not support System.IO as there is no file system in a browser. All methods that work with `path` are unavailable for WebGL.
+* WebGL does not support System.IO as there is no file system in a browser. All methods that work with files are unavailable. You can load audio clips from Resources and URL only.
 
