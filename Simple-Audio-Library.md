@@ -18,37 +18,37 @@
 ### AudioLoader
 | Method | Arguments | Description |
 | :--- | :--- | :--- |
-| AudioLoader.Load | string path | Synchronously loads `AudioClip` from the specified path and returns `AudioClip` instance. On large files code execution may freeze, consider using `LoadAsync()`. |
-| AudioLoader.Load | byte[] binary, AudioFormat format | Synchronously loads `AudioClip` from bytes and returns `AudioClip` instance. On large files code execution may freeze, consider using `LoadAsync()`. |
-| AudioLoader.LoadAsync | string path, Action<bool, string, AudioClip> callback | Asynchronously loads `AudioClip` from the specified path and returns `AudioClip` instance in callback. Should be started as a coroutine with `StartCoroutine()`. |
-| AudioLoader.LoadAsync | byte[] binary, AudioFormat format, Action<bool, string, AudioClip> callback | Asynchronously loads `AudioClip` from bytes and returns `AudioClip` instance in callback. Should be started as a coroutine with `StartCoroutine()`. |
-| AudioEditor.LoadFromWeb | string url | Synchronously loads `AudioClip` from the specified URL and returns `AudioClip` instance. On large files code execution may freeze, consider using LoadFromWebAsync(). |
-| AudioEditor.LoadFromWebAsync | string url, Action<bool, string, AudioClip> callback | Asynchronously loads `AudioClip` from the specified URL and returns `AudioClip` instance in callback. Should be started as a coroutine with StartCoroutine(). |
+| AudioLoader.Load | `string` path | Synchronously loads `AudioClip` from the specified path and returns `AudioClip` instance. On large files code execution may freeze, consider using `LoadAsync()`. |
+| AudioLoader.Load | `byte[]` binary, `AudioFormat` format | Synchronously loads `AudioClip` from bytes and returns `AudioClip` instance. On large files code execution may freeze, consider using `LoadAsync()`. |
+| AudioLoader.LoadAsync | `string` path, `Action<bool, string, AudioClip>` callback | Asynchronously loads `AudioClip` from the specified path and returns `AudioClip` instance in callback. Should be started as a coroutine with `StartCoroutine()`. |
+| AudioLoader.LoadAsync | `byte[]` binary, `AudioFormat` format, `Action<bool, string, AudioClip>` callback | Asynchronously loads `AudioClip` from bytes and returns `AudioClip` instance in callback. Should be started as a coroutine with `StartCoroutine()`. |
+| AudioEditor.LoadFromWeb | `string` url | Synchronously loads `AudioClip` from the specified URL and returns `AudioClip` instance. On large files code execution may freeze, consider using LoadFromWebAsync(). |
+| AudioEditor.LoadFromWebAsync | `string` url, `Action<bool, string, AudioClip>` callback | Asynchronously loads `AudioClip` from the specified URL and returns `AudioClip` instance in callback. Should be started as a coroutine with StartCoroutine(). |
 
 __* WebGL does not support System.IO as there is no file system in a browser. All methods that work with `path` are unavailable for WebGL.__
 ### AudioEncoder
 | Method | Arguments | Description |
 | :--- | :--- | :--- |
-| AudioEncoder.Encode| AudioClip clip, AudioFormat format, int bitRate = 128, float quality = 0.4f | Performs `AudioClip` encoding to the selected format. |
-| AudioEncoder.Encode | string path, AudioClip clip, AudioFormat format, int bitRate = 128, float quality = 0.4f | Performs `AudioClip` encoding to the selected format. |
-| AudioEncoder.EncodeToWav | AudioClip clip | Saves `AudioClip` as Waveform Audio File (WAV) and returns a byte array. |
-| AudioEncoder.EncodeToWav | AudioClip clip, string path | Saves `AudioClip` as Waveform Audio File (WAV) to the specified path. |
-| AudioEncoder.EncodeToMp3 | AudioClip clip, int bitRate = 128 | Saves `AudioClip` as MP3 and returns a byte array. |
-| AudioEncoder.EncodeToMp3 | AudioClip clip, string path, int bitRate = 128 | Saves `AudioClip` as MP3 to the specified path. |
-| AudioEncoder.EncodeToOgg | AudioClip clip | Saves `AudioClip` as Ogg Vorbis (OGG) and returns a byte array. |
-| AudioEncoder.EncodeToOgg | AudioClip clip, string path | Saves `AudioClip` as Ogg Vorbis (OGG) to the specified path. |
+| AudioEncoder.Encode| `AudioClip` clip, `AudioFormat` format, `int` bitRate = 128, `float` quality = 0.4f | Performs `AudioClip` encoding to the selected format. |
+| AudioEncoder.Encode | `string` path, `AudioClip` clip, `AudioFormat` format, `int` bitRate = 128, `float` quality = 0.4f | Performs `AudioClip` encoding to the selected format. |
+| AudioEncoder.EncodeToWav | `AudioClip` clip | Saves `AudioClip` as Waveform Audio File (WAV) and returns a byte array. |
+| AudioEncoder.EncodeToWav | `AudioClip` clip, `string` path | Saves `AudioClip` as Waveform Audio File (WAV) to the specified path. |
+| AudioEncoder.EncodeToMp3 | `AudioClip` clip, `int` bitRate = 128 | Saves `AudioClip` as MP3 and returns a byte array. |
+| AudioEncoder.EncodeToMp3 | `AudioClip` clip, `string` path, `int` bitRate = 128 | Saves `AudioClip` as MP3 to the specified path. |
+| AudioEncoder.EncodeToOgg | `AudioClip` clip, `float` quality = 0.4f | Saves `AudioClip` as Ogg Vorbis (OGG) and returns a byte array. |
+| AudioEncoder.EncodeToOgg | `AudioClip` clip, `string` path | Saves `AudioClip` as Ogg Vorbis (OGG) to the specified path. |
 ### AudioEditor
 | Method | Arguments | Description |
 | :--- | :--- | :--- |
-| AudioEditor.Copy | AudioClip source | Copies `AudioClip` and returns a new AudioClip instance. |
-| AudioEditor.Cut | AudioClip source, float start, float end | Cuts `AudioClip` by start and end time given (in seconds) and returns a new `AudioClip` instance. |
-| AudioEditor.ToMono | AudioClip source, bool average = true | Forces `AudioClip` (with 2 channels) to mono and returns a new AudioClip instance. Halves stereo `AudioClip` size. |
-| AudioEditor.SetSampleRate | AudioClip source, int frequency | Changes `AudioClip` frequency and returns a new `AudioClip` instance. |
-| AudioEditor.SetSpeed | AudioClip source, float speed | Changes `AudioClip` speed and returns a new `AudioClip` instance. Default playback speed is 1. |
-| AudioEditor.TrimSilence | AudioClip source, float min = 0.005f | Removes silence (empty samples) from the beginning and from the end of `AudioClip` and returns a new `AudioClip` instance. |
-| AudioEditor.ReadMeta | string path | Reads `ID3` tags from audio files. |
-| AudioEditor.CreateHistogramTexture | AudioClip clip, Color32 color, Color32 background, int width = 512, int height = 32 | Creates a histogram for `AudioClip` and returns a `Texture2D` instance. |
-| AudioEditor.CreateHistogramSprite | AudioClip clip, Color32 color, Color32 background, int width = 512, int height = 32 | Creates a sprite for `AudioClip` and returns a `Sprite` instance. |
+| AudioEditor.Copy | `AudioClip` source | Copies `AudioClip` and returns a new AudioClip instance. |
+| AudioEditor.Cut | `AudioClip` source, `float` start, `float` end | Cuts `AudioClip` by start and end time given (in seconds) and returns a new `AudioClip` instance. |
+| AudioEditor.ToMono | `AudioClip` source, `bool` average = true | Forces `AudioClip` (with 2 channels) to mono and returns a new AudioClip instance. Halves stereo `AudioClip` size. |
+| AudioEditor.SetSampleRate | `AudioClip` source, `int` frequency | Changes `AudioClip` frequency and returns a new `AudioClip` instance. |
+| AudioEditor.SetSpeed | `AudioClip` source, `float` speed | Changes `AudioClip` speed and returns a new `AudioClip` instance. Default playback speed is 1. |
+| AudioEditor.TrimSilence | `AudioClip` source, `float` min = 0.005f | Removes silence (empty samples) from the beginning and from the end of `AudioClip` and returns a new `AudioClip` instance. |
+| AudioEditor.ReadMeta | `string` path | Reads `ID3` tags from audio files. |
+| AudioEditor.CreateHistogramTexture | `AudioClip` clip, `Color32` color, `Color32` background, `int` width = 512, `int` height = 32 | Creates a histogram for `AudioClip` and returns a `Texture2D` instance. |
+| AudioEditor.CreateHistogramSprite | `AudioClip` clip, `Color32` color, `Color32` background, `int` width = 512, `int` height = 32 | Creates a sprite for `AudioClip` and returns a `Sprite` instance. |
 
 ## Known issues
 * When MP3 encoding results in a zero-byte file for small audio files, it's usually due to the MP3's lossy compression and the specific encoding parameters used.
