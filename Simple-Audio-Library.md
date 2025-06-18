@@ -58,3 +58,5 @@ __* WebGL does not support System.IO as there is no file system in a browser. Al
 * When MP3 encoding results in a zero-byte file for small audio files, it's usually due to the MP3's lossy compression and the specific encoding parameters used.
 * WebGL does not support System.IO as there is no file system in a browser. All methods that work with files are unavailable. You can load audio clips from Resources and URL only.
 
+## FAQ
+* **How to load audio clips in WebGL?** You can load audio clips from `Resources` or from URL with `AudioEditor.LoadFromWeb` or `AudioEditor.LoadFromWebAsync` (CORS should be enabled on the website).
