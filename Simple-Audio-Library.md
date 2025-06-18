@@ -7,14 +7,16 @@
 * [Unity Asset Store](https://assetstore.unity.com/packages/slug/206886)
 
 ## Supported platforms
-| Feature / Platform | Android | iOS| macOS | Windows (Standalone) | UWP | WebGL |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| Load from file/binary| ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |  |
-| Load from web | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
-| Encode to WAV | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
-| Encode to MP3 | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
-| Encode to OGG | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
-| Edit `AudioClip` | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
+| Feature / Platform | Android | iOS| macOS | Windows (Standalone) | UWP | WebGL | Other |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Load from file/binary| ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |  | ◍ |
+| Load from web | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ◍ |
+| Encode to WAV | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ◍ |
+| Encode to MP3 | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ◍ |
+| Encode to OGG | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ◍ |
+| Edit `AudioClip` | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ◍ |
+
+◍ - should work with managed C# codecs, but not tested.
 
 ## Script reference
 ### AudioLoader
