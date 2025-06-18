@@ -13,7 +13,7 @@
 | Load from web | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ◍ |
 | Encode to WAV | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ◍ |
 | Encode to MP3 | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ◍ |
-| Encode to OGG | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ◍ |
+| Encode to OGG | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |  | ◍ |
 | Edit `AudioClip` | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ◍ |
 
 ◍ - should work with managed C# codecs, but not tested. Make sure that `ManagedCodecs.dll` is enabled for target platform.
@@ -55,8 +55,9 @@ __* WebGL does not support System.IO as there is no file system in a browser. Al
 | AudioEditor.CreateHistogramSprite | `AudioClip` clip, `Color32` color, `Color32` background, `int` width = 512, `int` height = 32 | Creates a sprite for `AudioClip` and returns a `Sprite` instance. |
 
 ## Known issues
-* When MP3 encoding results in a zero-byte file for small audio files, it's usually due to the MP3's lossy compression and the specific encoding parameters used.
-* WebGL does not support System.IO as there is no file system in a browser. All methods that work with files are unavailable. You can load audio clips from Resources and URL only.
+* When MP3 encoding results in a zero-byte file for small audio files, it's usually due to the MP3's lossy compression and the specific encoding parameters used. [AS IS]
+* WebGL does not support System.IO as there is no file system in a browser. All methods that work with files are unavailable. You can load audio clips from Resources and URL only. [AS IS]
+* OGG Vorbis encoding stucks for WebGL builds. [UNDER INVESTIGATION]
 
 ## FAQ
 * **How to load audio clips in WebGL?** You can load audio clips from `Resources` or from URL with `AudioEditor.LoadFromWeb` or `AudioEditor.LoadFromWebAsync` (CORS should be enabled on the website).
