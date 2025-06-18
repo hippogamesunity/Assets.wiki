@@ -16,7 +16,7 @@
 | Encode to OGG | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ◍ |
 | Edit `AudioClip` | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ◍ |
 
-◍ - should work with managed C# codecs, but not tested.
+◍ - should work with managed C# codecs, but not tested. Make sure that `ManagedCodecs.dll` is enabled for target platform.
 
 ## Script reference
 ### AudioLoader
