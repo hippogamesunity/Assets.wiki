@@ -1,5 +1,5 @@
 ## Description
-**Simple Audio Library** is a `runtime` and `cross-platform` package for **Unity** for `loading`, `decoding`, `encoding` and `converting` audio clips. It also provides additional features for modifying audio clips (cut, trim, change sampling rate), reading ID3 tags and creating histograms.
+**Simple Audio Library** is a `runtime` and `cross-platform` package for **Unity** for `loading`, `decoding`, `encoding` and `converting` audio clips. It also provides additional features for modifying audio clips (normalize, cut, trim, change sampling rate), reading ID3 tags and creating histograms.
 
 **Simple Audio Library** is the most complete and powerfull audio library on the **Asset Store**.
 
@@ -47,6 +47,7 @@ __* WebGL does not support System.IO as there is no file system in a browser. Al
 | AudioEditor.Copy | `AudioClip` source | Copies `AudioClip` and returns a new `AudioClip` instance. |
 | AudioEditor.Cut | `AudioClip` source, `float` start, `float` end | Cuts `AudioClip` by start and end time given (in seconds) and returns a new `AudioClip` instance. |
 | AudioEditor.ToMono | `AudioClip` source, `bool` average = true | Forces `AudioClip` (with 2 channels) to mono and returns a new AudioClip instance. Halves stereo `AudioClip` size. |
+| AudioEditor.Normalize | `AudioClip` source | Normalize AudioClip returns a new AudioClip instance. Used to make audio louder. |
 | AudioEditor.SetSampleRate | `AudioClip` source, `int` frequency | Changes `AudioClip` frequency and returns a new `AudioClip` instance. |
 | AudioEditor.SetSpeed | `AudioClip` source, `float` speed | Changes `AudioClip` speed and returns a new `AudioClip` instance. Default playback speed is 1. |
 | AudioEditor.TrimSilence | `AudioClip` source, `float` min = 0.005f | Removes silence (empty samples) from the beginning and from the end of `AudioClip` and returns a new `AudioClip` instance. |
