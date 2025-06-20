@@ -65,8 +65,8 @@ __* WebGL does not support System.IO as there is no file system in a browser. Al
 * **How to load audio clips in WebGL?** You can load audio clips from `Resources` or from URL with `AudioEditor.LoadFromWeb` or `AudioEditor.LoadFromWebAsync` (CORS should be enabled on the website).
 
 ## Third party plugins
-* Lame-For-Unity is licensed under The MIT License (MIT)
-* Unity Vorbis Plugin is licensed under The MIT License (MIT)
-* GroovyCodecs is licensed under [LGPL-3.0]
-* .NET-Ogg-Vorbis-Encoder is licensed under The MIT License (MIT)
-* TagLib# is licensed under GNU Lesser General Public License v2.1
+* `Lame-For-Unity` is licensed under The MIT License (MIT)
+* `Unity Vorbis Plugin` is licensed under The MIT License (MIT)
+* `GroovyCodecs` is licensed under [LGPL-3.0]
+* `.NET-Ogg-Vorbis-Encoder` is licensed under The MIT License (MIT)
+* `TagLib#` is licensed under GNU Lesser General Public License v2.1
