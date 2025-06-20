@@ -1,6 +1,9 @@
 ## Description
 **Simple Audio Library** is a `runtime` and `cross-platform` package for **Unity** for `loading`, `decoding`, `encoding` and `converting` audio clips. It also provides additional features for modifying audio clips (cut, trim, normalize, change sampling rate and speed), reading ID3 tags and creating histograms.
 
+## Disclaimer
+**Simple Audio Library ** includes 3rd party assets for encoding audio. Please refer to `LICENSE.txt` available for each asset in `ThirdParty` folder. I provide limited support about 3rd party assets. If there are some issues with these assets, I can only contact authors for resolution.
+
 **Simple Audio Library** is the most complete and powerfull audio library on the **Asset Store**.
 
 ## Purchase
