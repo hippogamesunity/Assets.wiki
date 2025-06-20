@@ -4,7 +4,7 @@
 **Simple Audio Library** is the most complete and powerfull audio library on the **Asset Store**.
 
 ## Disclaimer
-**Simple Audio Library ** includes 3rd party assets for encoding audio. Please refer to `LICENSE.txt` available for each asset in `ThirdParty` folder. I provide limited support about 3rd party assets. If there are some issues with these assets, I can only contact authors for resolution.
+**Simple Audio Library** includes 3rd party assets for encoding audio. Please refer to `LICENSE.txt` available for each asset in `ThirdParty` folder. I provide limited support about 3rd party assets. If there are some issues with these assets, I can only contact authors for resolution.
 
 ## Purchase
 * [Unity Asset Store](https://assetstore.unity.com/packages/slug/206886)
