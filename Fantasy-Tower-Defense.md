@@ -3,17 +3,17 @@ All you need to build a Tower Defense game! Animated creatures, towers, tilesets
 
 ## How to use
 * Open and run `Creatures` scene to play with creatures.
-* Open and run `Gameplay` scene for gameplay demo.
+* Open and run `Gameplay` scene for the gameplay demo.
 * Open and run `Towers` scene to play tower shooting animations.
 
 ## Script reference
 You will find all scripts inside the `Scripts` folder. There are 5 script groups.
 
 ### Common
-General purpose scripts.
+General-purpose scripts.
 
 ### Creature
-Creature related scripts.
+Creature-related scripts.
 * CreatureState - a list (enum) of all possible creature states.
 * FaceExpressions - a list (enum) of all possible creature face expressions (when applied).
 * SoloAnimationState - used in Animator to block state transitions.
