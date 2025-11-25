@@ -19,8 +19,9 @@ Creature related scripts.
 * SoloAnimationState - used in Animator to block state transitions.
 
 ### Demo
-Demo scripts are used in our gameplay demo. All demo scripts are just basic examples, they don't cover all possible gameplay logic and mechanics.
-You can use demo scripts for learning and creating your own implementations based on them.
+Demo scripts are used in our gameplay demo.
+> All demo scripts are just basic examples, they don't cover all possible gameplay logic and mechanics.
+> You can use demo scripts for learning and creating your own implementations based on them.
 * Builder - a basic script to build towers based on the cursor position.
 * CreatureController - can be used to control creatures manually, with a keyboard. Used in `Creatures` scene.
 * Cursor - a basic cursor implementation to select world grid cells
@@ -36,7 +37,14 @@ You can use demo scripts for learning and creating your own implementations base
 
 ### Fx
 Scripts related to projectiles, magic and other effects.
+* FxManager - contains links to all effect prefabs.
+* ProjectileFade - used to fade in projectiles.
+* SpriteSheetAnimation - plays spritesheet-based animations.
 
 ### Scene
 Scripts used in scene setup.
+* CustomGrid - used to reposit game objects in a grid.
+* GridSnap - used to snap (attach game) objects to the grid.
+* SortingOrder - sets sorting order based on Y-position.
+* TimeScale - used for testing.
 
