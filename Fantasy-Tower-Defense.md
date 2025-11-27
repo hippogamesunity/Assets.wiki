@@ -5,6 +5,7 @@ All you need to build a Tower Defense game! Animated creatures, towers, tilesets
 * Open and run `Creatures` scene to play with creatures.
 * Open and run `Gameplay` scene for the gameplay demo.
 * Open and run `Towers` scene to play tower shooting animations.
+* Open and run `Weapons` scene to see all weapons.
 
 ## Script reference
 You will find all scripts inside the `Scripts` folder. There are 5 script groups.
