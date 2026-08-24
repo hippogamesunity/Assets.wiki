@@ -1,4 +1,4 @@
-## About Tiny Kingdom: Tower Defense
+## About
 All you need to build a Tower Defense game! Animated creatures, towers, tilesets, effects and more. Get on the [Asset Store](https://assetstore.unity.com/packages/slug/346906).
 
 ## How to use
